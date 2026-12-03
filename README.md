@@ -2,7 +2,7 @@
 
 Weekly bot that keeps my WoW addons on the current game version.
 
-Every Wednesday at 10:00 Copenhagen time it checks each addon below. If Blizzard's live interface numbers have moved past what the addon's latest release tag ships, it releases a patch from master. Whatever is unreleased on master ships with it: the interface/version bump, an `Updated for the latest World of Warcraft patch` line at the top of `[Unreleased]`, and the rest of that list. The release commit and tag are pushed to master together.
+Every Wednesday at 09:47 Copenhagen time it checks each addon below. If Blizzard's live interface numbers have moved past what the addon's latest release tag ships, it releases a patch from master. Whatever is unreleased on master ships with it: the interface/version bump, an `Updated for the latest World of Warcraft patch` line at the top of `[Unreleased]`, and the rest of that list. The release commit and tag are pushed to master together.
 
 The addons it checks are listed in [`addons.json`](addons.json) as `owner/repo` names.
 
